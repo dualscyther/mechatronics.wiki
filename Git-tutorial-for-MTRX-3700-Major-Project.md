@@ -1,5 +1,10 @@
 ## Git Tutorial
 
+### Foreword
+This tutorial only covers the absolute basics required to use Git. It is tailored specifically to
+the Mechatronics 3 Major Project (2016) although it is probably highly applicable as a general guide. It
+covers using Git from the command line, not GUI methods.
+
 ### Assumptions
 This tutorial assumes that some wizard has already made a Git repository (repo) on GitHub (or elsewhere).
 

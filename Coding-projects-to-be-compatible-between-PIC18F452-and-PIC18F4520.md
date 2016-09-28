@@ -20,7 +20,7 @@ The compiler automatically defines certain symbols based on which microprocessor
     #error Unknown processor!
     #endif
 
-There is actually already a header file which does exactly the code example above does (which I found by going through the C18 library code and looking at "xlcd.h". That file is "p18cxxx.h", so all you need to do to include your processor specific header file is:
+There is actually already a header file which does exactly the code example above does (which I found by going through the C18 library code and looking at "xlcd.h"). That file is "p18cxxx.h", so all you need to do to include your processor specific header file is:
 
     #include "p18cxxx.h"
 

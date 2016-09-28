@@ -1,6 +1,8 @@
 # If you're anal like I am
 You may want to make your projects compatible between both the minimal PIC18F4520 board and the PICDEM 2 PLUS (PIC18F452) board, so that you don't have to make two different files for all your code (or alternatively, so that you don't have to test your code exclusively on one board type and not the other). Of course, sometimes this can prove to be quite an effort anyway, especially if you are using different ports and pins (depending on which board you are using) in the same code section.
 
+Remember that there is a migration guide made by Microchip which is up on the MTRX3700 website. This guide (pdf) details the differences between the two chips.
+
 ## How to do it
 The compiler automatically defines certain symbols based on which microprocessor you have selected in your project settings in MPLAB. To make use of this, simply add these precompiler directives:
 

@@ -5,6 +5,8 @@ This tutorial only covers the absolute basics required to use Git. It is tailore
 the Mechatronics 3 Major Project (2016) although it is probably highly applicable as a general guide. It
 covers using Git from the command line, not GUI methods.
 
+This guide might also not be 100% accurate, so please shoot me a message if you see anything that needs changing!
+
 ### Assumptions
 This tutorial assumes that some wizard has already made a Git repository (repo) on GitHub (or elsewhere).
 
@@ -128,6 +130,8 @@ Usual procedure is:
 Usually you don't want to push to the master branch, you want to work in, and push
 to your own branches. Push to the master only when you are sure your code is
 both working, well commented, and follows the coding standard.
+
+There's a lot more to Git than what you just went through, but hopefully this is enough to get you on your feet and coding blissfully knowing that you don't need to keep track of your files manually ever again!
 
 ### Merging branches
 To do

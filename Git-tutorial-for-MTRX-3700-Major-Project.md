@@ -136,5 +136,11 @@ There's a lot more to Git than what you just went through, but hopefully this is
 ### Keeping a .gitignore file
 You also want to add a .gitignore file to your directory. This will tell Git which files it doesn't need to track, which saves time when you commit and push, and makes your command line less cluttered when using commands like "**git status**". The .gitignore file that I use for the major project is in this repository.
 
+If you change your .gitignore (or add one when you didn't previously have one) then you'll need to tell Git to stop tracking some files. Do this using these commands:
+
+    git rm -r --cached .
+    git add .
+    git commit -m "Removing all files in .gitignore"
+
 ### Merging branches
 To do

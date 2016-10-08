@@ -133,7 +133,7 @@ both working, well commented, and follows the coding standard.
 
 There's a lot more to Git than what you just went through, but hopefully this is enough to get you on your feet and coding blissfully knowing that you don't need to keep track of your files manually ever again!
 
-### .gitignore
+### Keeping a .gitignore file
 You also want to add a .gitignore file to your directory. This will tell Git which files it doesn't need to track, which saves time when you commit and push, and makes your command line less cluttered when using commands like "**git status**". The .gitignore file that I use for the major project is in this repository.
 
 ### Merging branches

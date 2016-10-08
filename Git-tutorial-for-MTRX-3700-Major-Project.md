@@ -140,7 +140,7 @@ If you change your .gitignore (or add one when you didn't previously have one) t
 
     git rm -r --cached .
     git add .
-    git commit -m "Removing all files in .gitignore"
+    git commit -m "Removes all files in .gitignore"
 
 ### Merging branches
 To do

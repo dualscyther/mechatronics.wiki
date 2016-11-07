@@ -29,7 +29,7 @@ Assuming a separate assembly file:
 
 		END
 
-### b)
+	### b)
 
 	Assuming a separate assembly file:
 
@@ -44,6 +44,8 @@ Assuming a separate assembly file:
 		BTFSS	PIR1, 2		; Test if it was CCP1 interrupt
 		BRA	NotCCPInterrupt
 		BCF	PIR1, 2		; Clear the interrupt flag
+		BTFSS	PIE1, 2		; Test if it was CCP1 interrupt
+		BRA 	NotCCPInterrupt
 		BTFSS	CCP1CON, 0	; Skip branch if rising edge capture
 		BRA	FallingEdge
 		

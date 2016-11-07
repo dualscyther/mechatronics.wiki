@@ -1,14 +1,14 @@
 # MTRX3700 2004 Exam
 
-## Question 2
+## Question 1
 
-### Part (a)
+### a)
 
-Write assembly-language code to initialise Port B and the SPI circuitry for interfacing with the digital potentiometer chip.
-
-#### Solution
-```
-fasdfasdf
-asdfasdf
-Fdafsdf
-```
+RC2/CCP1
+T1CON
+T3CON
+CCP1CON
+PIE1
+IPR1
+INTCON
+RCON

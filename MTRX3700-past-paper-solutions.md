@@ -29,7 +29,7 @@ Assuming a separate assembly file:
 
 		END
 
-	### b)
+### b)
 
 	Assuming a separate assembly file:
 
